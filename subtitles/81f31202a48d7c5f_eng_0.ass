@@ -1,0 +1,364 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1440
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.45,0:00:02.42,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:00:07.45,0:00:09.88,Default,,0,0,0,,whoosh
+Dialogue: 0,0:00:14.51,0:00:15.58,Default,,0,0,0,,[click]
+Dialogue: 0,0:00:16.48,0:00:17.55,Default,,0,0,0,,[click]
+Dialogue: 0,0:00:18.28,0:00:19.35,Default,,0,0,0,,[click]
+Dialogue: 0,0:00:19.81,0:00:20.88,Default,,0,0,0,,[click]
+Dialogue: 0,0:00:22.15,0:00:24.42,Default,,0,0,0,,[electrical crackling]
+Dialogue: 0,0:00:35.41,0:00:37.84,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:00:39.18,0:00:40.18,Default,,0,0,0,,[rock music]
+Dialogue: 0,0:00:40.18,0:00:42.78,Default,,0,0,0,,[engine revs]
+Dialogue: 0,0:00:51.65,0:00:54.15,Default,,0,0,0,,♪ Living here in Jersey ♪
+Dialogue: 0,0:00:54.15,0:00:57.48,Default,,0,0,0,,♪ Fighting villains from afar ♪
+Dialogue: 0,0:00:57.48,0:01:00.08,Default,,0,0,0,,♪ You gotta find first gear ♪
+Dialogue: 0,0:01:00.08,0:01:03.95,Default,,0,0,0,,♪ In your giant robot car ♪
+Dialogue: 0,0:01:03.95,0:01:06.88,Default,,0,0,0,,♪ You dig giant robots ♪
+Dialogue: 0,0:01:06.88,0:01:10.08,Default,,0,0,0,,♪ I dig giant robots ♪
+Dialogue: 0,0:01:10.08,0:01:12.95,Default,,0,0,0,,♪ We dig giant robots ♪
+Dialogue: 0,0:01:12.95,0:01:16.52,Default,,0,0,0,,♪ Chicks dig giant robots ♪
+Dialogue: 0,0:01:18.75,0:01:20.12,Default,,0,0,0,,♪ Nice ♪♪
+Dialogue: 0,0:01:23.31,0:01:26.61,Default,,0,0,0,,Ahh, man, what is it\Nwith people?
+Dialogue: 0,0:01:26.61,0:01:28.88,Default,,0,0,0,,Getting bashed by some\Nevil, planet eating
+Dialogue: 0,0:01:28.88,0:01:30.08,Default,,0,0,0,,bad guy is one thing.
+Dialogue: 0,0:01:30.08,0:01:32.08,Default,,0,0,0,,But getting dings\Nin a parking lot?
+Dialogue: 0,0:01:32.08,0:01:34.48,Default,,0,0,0,,That just ain't right.
+Dialogue: 0,0:01:34.48,0:01:35.85,Default,,0,0,0,,So, crush 'em.
+Dialogue: 0,0:01:36.48,0:01:39.31,Default,,0,0,0,,[rock music]
+Dialogue: 0,0:01:39.31,0:01:41.84,Default,,0,0,0,,[clangs]
+Dialogue: 0,0:01:44.65,0:01:46.62,Default,,0,0,0,,[crushing]
+Dialogue: 0,0:01:46.61,0:01:48.38,Default,,0,0,0,,Nah, too easy.
+Dialogue: 0,0:01:50.41,0:01:52.78,Default,,0,0,0,,[kids yelling indistinctly]
+Dialogue: 0,0:01:52.78,0:01:54.75,Default,,0,0,0,,[organ music]
+Dialogue: 0,0:01:54.75,0:01:55.78,Default,,0,0,0,,[smashes]
+Dialogue: 0,0:01:55.78,0:01:58.35,Default,,0,0,0,,[crowd cheering]
+Dialogue: 0,0:02:06.01,0:02:08.61,Default,,0,0,0,,[crowd screaming]
+Dialogue: 0,0:02:11.88,0:02:13.85,Default,,0,0,0,,Cool.
+Dialogue: 0,0:02:15.78,0:02:20.31,Default,,0,0,0,,I'm picking up a highly powerful\Nspatial anomaly in the vicinity.
+Dialogue: 0,0:02:20.31,0:02:23.91,Default,,0,0,0,,A highly powerful\Nspacey anoma-what?
+Dialogue: 0,0:02:23.91,0:02:28.34,Default,,0,0,0,,Something or someone just\Narrived from very far away.
+Dialogue: 0,0:02:28.35,0:02:32.22,Default,,0,0,0,,How far away? Like, planet of\Nthe alien bounty babes far away?
+Dialogue: 0,0:02:32.21,0:02:33.68,Default,,0,0,0,,Or like Hoboken?
+Dialogue: 0,0:02:34.35,0:02:36.35,Default,,0,0,0,,What is wrong with you?
+Dialogue: 0,0:02:36.35,0:02:39.48,Default,,0,0,0,,- Too much free time.\N- 'Oh, well.'
+Dialogue: 0,0:02:39.48,0:02:42.71,Default,,0,0,0,,Let's go check out what bad\Nguy I get to whoop this week.
+Dialogue: 0,0:02:42.71,0:02:44.04,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:02:44.05,0:02:46.42,Default,,0,0,0,,[tires squealing]
+Dialogue: 0,0:02:46.41,0:02:47.51,Default,,0,0,0,,crash
+Dialogue: 0,0:02:49.21,0:02:51.78,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:02:54.15,0:02:56.75,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:03:00.78,0:03:01.91,Default,,0,0,0,,zap
+Dialogue: 0,0:03:01.91,0:03:03.24,Default,,0,0,0,,(all)\NAh!
+Dialogue: 0,0:03:04.28,0:03:07.38,Default,,0,0,0,,Hey, watch it.\NI just finished waxing Megas.
+Dialogue: 0,0:03:11.25,0:03:12.88,Default,,0,0,0,,(Jamie)\N'Whoa.'
+Dialogue: 0,0:03:12.88,0:03:14.78,Default,,0,0,0,,Hey, it is\Nan alien bounty babe.
+Dialogue: 0,0:03:14.78,0:03:17.45,Default,,0,0,0,,I'm here to collect\Nthe price on your head.
+Dialogue: 0,0:03:17.45,0:03:20.02,Default,,0,0,0,,Now, surrender and come quietly.
+Dialogue: 0,0:03:20.01,0:03:22.11,Default,,0,0,0,,Or things will get messy.
+Dialogue: 0,0:03:22.11,0:03:24.91,Default,,0,0,0,,Listen, I ain't sure\Nwhat's goin' on here
+Dialogue: 0,0:03:24.91,0:03:26.34,Default,,0,0,0,,but I ain't going nowhere.
+Dialogue: 0,0:03:26.35,0:03:27.68,Default,,0,0,0,,Yeah, if you want a throw down
+Dialogue: 0,0:03:27.68,0:03:29.21,Default,,0,0,0,,I think you're\Ngonna need to go back home
+Dialogue: 0,0:03:29.21,0:03:31.48,Default,,0,0,0,,and pick up a giant\Nrobot or something.
+Dialogue: 0,0:03:33.28,0:03:35.71,Default,,0,0,0,,whoosh
+Dialogue: 0,0:03:42.98,0:03:44.65,Default,,0,0,0,,Well, that's something.
+Dialogue: 0,0:03:44.65,0:03:47.22,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:03:50.85,0:03:53.45,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:04:02.48,0:04:03.58,Default,,0,0,0,,thud
+Dialogue: 0,0:04:13.61,0:04:15.08,Default,,0,0,0,,Coop, look out!
+Dialogue: 0,0:04:15.55,0:04:17.25,Default,,0,0,0,,crash
+Dialogue: 0,0:04:18.01,0:04:20.24,Default,,0,0,0,,You call\N{\i1}that{\i0}\Nlooking out?
+Dialogue: 0,0:04:20.25,0:04:23.22,Default,,0,0,0,,Uh...let's try\Na different tactic.
+Dialogue: 0,0:04:26.31,0:04:29.48,Default,,0,0,0,,Coop, this may not\Nbe the best tactic.
+Dialogue: 0,0:04:38.51,0:04:41.11,Default,,0,0,0,,crash
+Dialogue: 0,0:04:42.38,0:04:44.71,Default,,0,0,0,,You see?\NThat wasn't so bad.
+Dialogue: 0,0:04:46.11,0:04:48.38,Default,,0,0,0,,(Kiva)\NIt appears to be unconscious.
+Dialogue: 0,0:04:48.38,0:04:50.65,Default,,0,0,0,,Hey, where'd that\Nalien chick go?
+Dialogue: 0,0:04:51.15,0:04:52.65,Default,,0,0,0,,No sign of her.
+Dialogue: 0,0:04:55.25,0:04:57.02,Default,,0,0,0,,Who's up\Nfor something to eat?
+Dialogue: 0,0:04:57.01,0:05:00.64,Default,,0,0,0,,Eat? What if that thing wakes up\Nand he wants something to eat?
+Dialogue: 0,0:05:00.65,0:05:03.88,Default,,0,0,0,,Then he'll...have to\Nget in line behind me.
+Dialogue: 0,0:05:05.15,0:05:07.42,Default,,0,0,0,,[rock music]
+Dialogue: 0,0:05:08.68,0:05:11.68,Default,,0,0,0,,Now, don't go spilling\Nany of that in the back seat.
+Dialogue: 0,0:05:11.68,0:05:15.21,Default,,0,0,0,,You hear me?\NI like to keep my ride clean.
+Dialogue: 0,0:05:18.88,0:05:21.51,Default,,0,0,0,,So, um, speaking of ride.
+Dialogue: 0,0:05:21.51,0:05:22.81,Default,,0,0,0,,Where is Megas?
+Dialogue: 0,0:05:24.21,0:05:27.08,Default,,0,0,0,,I parked it right here.\NNext to the fire hydrant.
+Dialogue: 0,0:05:27.81,0:05:29.68,Default,,0,0,0,,Maybe it was the other hydrant.
+Dialogue: 0,0:05:30.38,0:05:32.35,Default,,0,0,0,,Or maybe it was over there.
+Dialogue: 0,0:05:32.35,0:05:34.22,Default,,0,0,0,,It's an 80-foot robot.
+Dialogue: 0,0:05:34.21,0:05:37.51,Default,,0,0,0,,If we can't see it,\Nobviously, it's not here.
+Dialogue: 0,0:05:37.51,0:05:38.81,Default,,0,0,0,,Not here?
+Dialogue: 0,0:05:38.81,0:05:41.08,Default,,0,0,0,,It-but-nah..
+Dialogue: 0,0:05:41.08,0:05:42.68,Default,,0,0,0,,It can't be.
+Dialogue: 0,0:05:42.68,0:05:45.81,Default,,0,0,0,,Dude, that alien space chick\Nmust have jacked your ride.
+Dialogue: 0,0:05:45.81,0:05:47.28,Default,,0,0,0,,That's impossible.
+Dialogue: 0,0:05:47.28,0:05:50.71,Default,,0,0,0,,Megas has a built-in black box\Ninternal security grid.
+Dialogue: 0,0:05:51.55,0:05:54.38,Default,,0,0,0,,Uh...what black box?
+Dialogue: 0,0:05:54.81,0:05:57.41,Default,,0,0,0,,[rock music]
+Dialogue: 0,0:05:58.85,0:06:01.12,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:06:02.18,0:06:05.55,Default,,0,0,0,,Hey, guys, I think I know\Nwhat happened to Megas.
+Dialogue: 0,0:06:11.21,0:06:13.71,Default,,0,0,0,,What does ``tow away zone`` mean?
+Dialogue: 0,0:06:13.71,0:06:15.48,Default,,0,0,0,,I can't believe it!
+Dialogue: 0,0:06:15.98,0:06:17.55,Default,,0,0,0,,I was towed!
+Dialogue: 0,0:06:21.41,0:06:22.28,Default,,0,0,0,,Towed?
+Dialogue: 0,0:06:22.28,0:06:24.25,Default,,0,0,0,,I save the Earth\Nevery other day
+Dialogue: 0,0:06:24.25,0:06:25.62,Default,,0,0,0,,and this is the thanks I get.
+Dialogue: 0,0:06:25.61,0:06:29.31,Default,,0,0,0,,Oh, man, now I gotta\Ngo down to the impound lot.
+Dialogue: 0,0:06:29.31,0:06:31.48,Default,,0,0,0,,Then you\N{\i1}know{\i0}\Nwhere Megas is?
+Dialogue: 0,0:06:31.48,0:06:33.65,Default,,0,0,0,,Let's go get it.
+Dialogue: 0,0:06:33.65,0:06:38.28,Default,,0,0,0,,You just don't breeze in and get\Nsomething from the impound lot.
+Dialogue: 0,0:06:38.28,0:06:39.38,Default,,0,0,0,,Jeez.
+Dialogue: 0,0:06:39.38,0:06:41.78,Default,,0,0,0,,Coop, a dangerous alien\Nis at large.
+Dialogue: 0,0:06:41.78,0:06:43.05,Default,,0,0,0,,We need Megas back.
+Dialogue: 0,0:06:43.05,0:06:44.08,Default,,0,0,0,,[crash]
+Dialogue: 0,0:06:44.08,0:06:46.68,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:06:49.21,0:06:51.98,Default,,0,0,0,,So, that's where\Nthat alien space chick went.
+Dialogue: 0,0:06:51.98,0:06:53.51,Default,,0,0,0,,The Speedimart.
+Dialogue: 0,0:06:55.45,0:06:56.72,Default,,0,0,0,,Oh!
+Dialogue: 0,0:06:56.71,0:06:57.81,Default,,0,0,0,,boom
+Dialogue: 0,0:07:00.05,0:07:01.32,Default,,0,0,0,,thuds
+Dialogue: 0,0:07:01.65,0:07:03.25,Default,,0,0,0,,crash
+Dialogue: 0,0:07:03.25,0:07:04.12,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:07:04.11,0:07:06.68,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:07:09.31,0:07:11.71,Default,,0,0,0,,We can't let Megas\Nfall into her hands.
+Dialogue: 0,0:07:11.71,0:07:14.94,Default,,0,0,0,,Just go do whatever you\Nhave to do to get it back.
+Dialogue: 0,0:07:14.95,0:07:16.58,Default,,0,0,0,,I'll hold her off.
+Dialogue: 0,0:07:17.11,0:07:18.61,Default,,0,0,0,,'And hurry.'
+Dialogue: 0,0:07:18.61,0:07:22.14,Default,,0,0,0,,Hurry? Obviously, they don't\Nhave impound lots in the future.
+Dialogue: 0,0:07:26.15,0:07:27.42,Default,,0,0,0,,[knuckles cracking]
+Dialogue: 0,0:07:38.01,0:07:39.44,Default,,0,0,0,,[rock music]
+Dialogue: 0,0:07:39.45,0:07:42.18,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:07:42.18,0:07:44.78,Default,,0,0,0,,[horn honking]
+Dialogue: 0,0:07:49.71,0:07:51.34,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:07:51.35,0:07:53.72,Default,,0,0,0,,Guess you're not so tough\Nwithout your monster.
+Dialogue: 0,0:07:54.68,0:07:56.08,Default,,0,0,0,,Guess again.
+Dialogue: 0,0:07:57.61,0:07:58.98,Default,,0,0,0,,Oh!
+Dialogue: 0,0:07:58.98,0:08:01.58,Default,,0,0,0,,[panting]
+Dialogue: 0,0:08:07.88,0:08:09.75,Default,,0,0,0,,Hey, Coop, how you doing?
+Dialogue: 0,0:08:11.41,0:08:13.21,Default,,0,0,0,,Cal, buddy..
+Dialogue: 0,0:08:14.21,0:08:16.11,Default,,0,0,0,,I gotta get my wheels.
+Dialogue: 0,0:08:16.11,0:08:17.41,Default,,0,0,0,,It's an emergency.
+Dialogue: 0,0:08:17.41,0:08:19.61,Default,,0,0,0,,[chuckles]\NMust be for you to run.
+Dialogue: 0,0:08:19.61,0:08:22.48,Default,,0,0,0,,Just pay up, flash your license,\Nand it's all yours.
+Dialogue: 0,0:08:29.41,0:08:34.78,Default,,0,0,0,,Coop, man, this license of yours\Nexpired. Seventeen months ago.
+Dialogue: 0,0:08:34.78,0:08:36.81,Default,,0,0,0,,That a problem?
+Dialogue: 0,0:08:36.81,0:08:39.28,Default,,0,0,0,,Oh, only if you\Nwant your ride back.
+Dialogue: 0,0:08:39.28,0:08:41.38,Default,,0,0,0,,You gotta get yourself\Ndown to the D.M.V.
+Dialogue: 0,0:08:41.38,0:08:44.28,Default,,0,0,0,,Yech. That place\Nsmells like old people.
+Dialogue: 0,0:08:44.71,0:08:46.08,Default,,0,0,0,,The D.M.V.?
+Dialogue: 0,0:08:46.08,0:08:48.31,Default,,0,0,0,,Oh, man, but I..
+Dialogue: 0,0:08:48.81,0:08:51.41,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:08:53.41,0:08:54.78,Default,,0,0,0,,Rules are rules.
+Dialogue: 0,0:08:55.68,0:08:57.71,Default,,0,0,0,,I hate the D.M.V.
+Dialogue: 0,0:09:00.91,0:09:02.48,Default,,0,0,0,,[elevator music]
+Dialogue: 0,0:09:02.48,0:09:03.95,Default,,0,0,0,,ding
+Dialogue: 0,0:09:03.95,0:09:05.88,Default,,0,0,0,,Now serving 12.
+Dialogue: 0,0:09:09.91,0:09:12.48,Default,,0,0,0,,I\N{\i1}really{\i0}\Nhate the D.M.V.
+Dialogue: 0,0:09:13.95,0:09:16.48,Default,,0,0,0,,[zapping]
+Dialogue: 0,0:09:16.48,0:09:18.05,Default,,0,0,0,,[rock music]
+Dialogue: 0,0:09:18.05,0:09:19.62,Default,,0,0,0,,zap
+Dialogue: 0,0:09:19.61,0:09:21.14,Default,,0,0,0,,[glass shatters]
+Dialogue: 0,0:09:26.35,0:09:27.48,Default,,0,0,0,,ding
+Dialogue: 0,0:09:27.48,0:09:29.88,Default,,0,0,0,,[elevator music]
+Dialogue: 0,0:09:39.38,0:09:41.81,Default,,0,0,0,,[rock music]
+Dialogue: 0,0:09:45.35,0:09:47.68,Default,,0,0,0,,You're not getting Megas\Noff this planet.
+Dialogue: 0,0:09:47.68,0:09:49.61,Default,,0,0,0,,That clumsy robot?
+Dialogue: 0,0:09:49.61,0:09:52.68,Default,,0,0,0,,I came for a much\Nmore valuable prize.
+Dialogue: 0,0:09:52.68,0:09:54.65,Default,,0,0,0,,- You.\N- Me?
+Dialogue: 0,0:09:55.71,0:09:58.08,Default,,0,0,0,,[coughing]
+Dialogue: 0,0:09:58.08,0:10:00.65,Default,,0,0,0,,[elevator music]
+Dialogue: 0,0:10:02.11,0:10:03.31,Default,,0,0,0,,Psst. Jamie.
+Dialogue: 0,0:10:03.31,0:10:06.28,Default,,0,0,0,,What the heck is...\Nright of way?
+Dialogue: 0,0:10:07.75,0:10:09.52,Default,,0,0,0,,No sharing information!
+Dialogue: 0,0:10:09.51,0:10:11.71,Default,,0,0,0,,Look, I don't\Nhave time for this.
+Dialogue: 0,0:10:11.71,0:10:15.34,Default,,0,0,0,,I gotta go rescue a friend from\Nthis monster riding alien chick.
+Dialogue: 0,0:10:15.35,0:10:16.52,Default,,0,0,0,,I gotta go rescue a friend
+Dialogue: 0,0:10:16.51,0:10:18.88,Default,,0,0,0,,from a monster riding\Nalien chick, too.
+Dialogue: 0,0:10:18.88,0:10:20.65,Default,,0,0,0,,Yeah, me, too.
+Dialogue: 0,0:10:20.65,0:10:23.25,Default,,0,0,0,,[rock music]
+Dialogue: 0,0:10:30.91,0:10:32.18,Default,,0,0,0,,thud
+Dialogue: 0,0:10:33.61,0:10:35.58,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:10:52.45,0:10:54.95,Default,,0,0,0,,Your file makes no mention\Nof your superior
+Dialogue: 0,0:10:54.95,0:10:56.55,Default,,0,0,0,,hand-to-hand abilities.
+Dialogue: 0,0:10:56.55,0:10:58.25,Default,,0,0,0,,I'll need to amend it.
+Dialogue: 0,0:10:58.25,0:11:02.58,Default,,0,0,0,,After I add date\Nof capture, of course.
+Dialogue: 0,0:11:02.58,0:11:05.25,Default,,0,0,0,,What possible interest\Ncould anyone have in me?
+Dialogue: 0,0:11:05.25,0:11:07.85,Default,,0,0,0,,You underestimate yourself,\NKiva Onderu
+Dialogue: 0,0:11:07.85,0:11:10.85,Default,,0,0,0,,born 15 September, 3012.
+Dialogue: 0,0:11:11.75,0:11:14.12,Default,,0,0,0,,You wanna know about the future.
+Dialogue: 0,0:11:14.11,0:11:15.88,Default,,0,0,0,,The past to you.
+Dialogue: 0,0:11:15.88,0:11:17.28,Default,,0,0,0,,Some people\Nwould pay a great deal
+Dialogue: 0,0:11:17.28,0:11:19.38,Default,,0,0,0,,to know events\Nbefore they happen.
+Dialogue: 0,0:11:19.38,0:11:21.85,Default,,0,0,0,,I'll never tell you anything.
+Dialogue: 0,0:11:23.01,0:11:25.61,Default,,0,0,0,,- Aughh..\N- Oh, you won't have to.
+Dialogue: 0,0:11:25.61,0:11:27.81,Default,,0,0,0,,I intend to extract\Nthe information
+Dialogue: 0,0:11:27.81,0:11:29.91,Default,,0,0,0,,directly from your brain.
+Dialogue: 0,0:11:29.91,0:11:31.84,Default,,0,0,0,,They say\Nthe process is painless.
+Dialogue: 0,0:11:31.85,0:11:34.58,Default,,0,0,0,,But I do hope\Nthey're wrong.
+Dialogue: 0,0:11:35.01,0:11:36.48,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:11:38.28,0:11:40.18,Default,,0,0,0,,I like it when they run.
+Dialogue: 0,0:11:40.75,0:11:43.25,Default,,0,0,0,,Road test? Me?
+Dialogue: 0,0:11:43.25,0:11:45.68,Default,,0,0,0,,But I gotta go save the world.
+Dialogue: 0,0:11:45.68,0:11:47.58,Default,,0,0,0,,If I start making exceptions
+Dialogue: 0,0:11:47.58,0:11:49.71,Default,,0,0,0,,this whole place\Nwould fall apart.
+Dialogue: 0,0:11:50.98,0:11:53.58,Default,,0,0,0,,[rock music]
+Dialogue: 0,0:11:54.45,0:11:56.88,Default,,0,0,0,,[thumping]
+Dialogue: 0,0:12:05.88,0:12:08.31,Default,,0,0,0,,[zapping]
+Dialogue: 0,0:12:08.31,0:12:14.41,Default,,0,0,0,,Ha ha ha ha ha ha..
+Dialogue: 0,0:12:17.81,0:12:19.81,Default,,0,0,0,,Sure, I'll give you fall apart..
+Dialogue: 0,0:12:20.45,0:12:22.55,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:12:22.55,0:12:24.95,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:12:24.95,0:12:26.78,Default,,0,0,0,,crash
+Dialogue: 0,0:12:40.88,0:12:42.51,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:12:42.51,0:12:45.91,Default,,0,0,0,,Mind the cones.\NThe cones are not your enemy.
+Dialogue: 0,0:12:45.91,0:12:48.18,Default,,0,0,0,,Doesn't mean\Nhe won't run 'em down.
+Dialogue: 0,0:12:49.95,0:12:52.55,Default,,0,0,0,,[tires squealing]
+Dialogue: 0,0:12:57.18,0:12:59.21,Default,,0,0,0,,This is not proper procedure.
+Dialogue: 0,0:12:59.21,0:13:01.21,Default,,0,0,0,,I told you\NI don't need no test.
+Dialogue: 0,0:13:01.21,0:13:03.18,Default,,0,0,0,,I'm a great driver.
+Dialogue: 0,0:13:03.68,0:13:04.78,Default,,0,0,0,,crash
+Dialogue: 0,0:13:06.35,0:13:07.62,Default,,0,0,0,,Nice.
+Dialogue: 0,0:13:07.61,0:13:10.21,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:13:12.85,0:13:15.45,Default,,0,0,0,,[rumbling]
+Dialogue: 0,0:13:24.18,0:13:26.28,Default,,0,0,0,,[electricity crackling]
+Dialogue: 0,0:13:32.35,0:13:33.85,Default,,0,0,0,,[police siren blaring]
+Dialogue: 0,0:13:33.85,0:13:35.12,Default,,0,0,0,,crash
+Dialogue: 0,0:13:35.11,0:13:36.54,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:13:36.55,0:13:38.02,Default,,0,0,0,,What is that?
+Dialogue: 0,0:13:38.01,0:13:39.54,Default,,0,0,0,,See? I told you.
+Dialogue: 0,0:13:39.55,0:13:41.75,Default,,0,0,0,,'That's what I'm trying\Nto save my friend from.'
+Dialogue: 0,0:13:42.21,0:13:43.74,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:13:43.75,0:13:45.15,Default,,0,0,0,,[tires squealing]
+Dialogue: 0,0:13:45.15,0:13:46.82,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:13:46.81,0:13:50.14,Default,,0,0,0,,- You forgot to signal.\N- I'll give you a signal.
+Dialogue: 0,0:13:52.98,0:13:55.58,Default,,0,0,0,,[rock music]
+Dialogue: 0,0:14:01.58,0:14:02.68,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:14:03.95,0:14:05.22,Default,,0,0,0,,clink
+Dialogue: 0,0:14:05.78,0:14:08.78,Default,,0,0,0,,[horn honking]
+Dialogue: 0,0:14:24.65,0:14:25.75,Default,,0,0,0,,Unh!
+Dialogue: 0,0:14:26.75,0:14:27.85,Default,,0,0,0,,clang
+Dialogue: 0,0:14:27.85,0:14:30.45,Default,,0,0,0,,[rumbling]
+Dialogue: 0,0:14:31.58,0:14:34.18,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:14:44.41,0:14:46.78,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:14:47.98,0:14:50.71,Default,,0,0,0,,Hmm. There's something\Nyou don't see every day.
+Dialogue: 0,0:14:56.08,0:14:57.35,Default,,0,0,0,,clang
+Dialogue: 0,0:15:02.75,0:15:05.35,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:15:10.78,0:15:12.81,Default,,0,0,0,,I've never lost a bounty.
+Dialogue: 0,0:15:16.31,0:15:18.28,Default,,0,0,0,,First time for everything.
+Dialogue: 0,0:15:18.28,0:15:20.88,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:15:22.98,0:15:24.81,Default,,0,0,0,,Once again, nice.
+Dialogue: 0,0:15:24.81,0:15:27.11,Default,,0,0,0,,[rock music]
+Dialogue: 0,0:15:27.11,0:15:29.71,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:15:43.58,0:15:44.68,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:15:46.28,0:15:47.38,Default,,0,0,0,,[tires squealing]
+Dialogue: 0,0:15:47.38,0:15:49.01,Default,,0,0,0,,[Coop honking horn]\N'Yo, Kiva!'
+Dialogue: 0,0:15:49.01,0:15:50.38,Default,,0,0,0,,As soon as I finish this test
+Dialogue: 0,0:15:50.38,0:15:52.98,Default,,0,0,0,,I'm coming back\Nwith Megas to save you.
+Dialogue: 0,0:15:52.98,0:15:55.38,Default,,0,0,0,,Coop? Ah!
+Dialogue: 0,0:15:56.98,0:15:58.25,Default,,0,0,0,,thunk
+Dialogue: 0,0:15:59.45,0:16:02.82,Default,,0,0,0,,I'll be sure to thank your\Nfriends for their help.
+Dialogue: 0,0:16:03.45,0:16:05.28,Default,,0,0,0,,[low roar]
+Dialogue: 0,0:16:05.95,0:16:07.22,Default,,0,0,0,,(male #1)\N'Yaaaaaahhhh..'
+Dialogue: 0,0:16:07.21,0:16:09.91,Default,,0,0,0,,Jamie, quit screaming\Nlike a little girl.
+Dialogue: 0,0:16:09.91,0:16:11.18,Default,,0,0,0,,Dude, it's him.
+Dialogue: 0,0:16:11.18,0:16:12.21,Default,,0,0,0,,- Oh! Oh! Aaah!\N- You!
+Dialogue: 0,0:16:12.21,0:16:14.14,Default,,0,0,0,,Quit screaming\Nlike Jamie.
+Dialogue: 0,0:16:14.85,0:16:15.92,Default,,0,0,0,,[horn honks]
+Dialogue: 0,0:16:15.91,0:16:17.51,Default,,0,0,0,,[tires squealing]
+Dialogue: 0,0:16:17.51,0:16:18.78,Default,,0,0,0,,crash
+Dialogue: 0,0:16:22.68,0:16:25.31,Default,,0,0,0,,Okay, that's it, by the\Nauthority vested in me
+Dialogue: 0,0:16:25.31,0:16:28.48,Default,,0,0,0,,by the D .M .V., I hereby grant\Nyou a provisional license.
+Dialogue: 0,0:16:28.48,0:16:30.01,Default,,0,0,0,,Rock on.
+Dialogue: 0,0:16:30.01,0:16:32.68,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:16:32.68,0:16:34.88,Default,,0,0,0,,Release this man's vehicle.
+Dialogue: 0,0:16:34.88,0:16:36.78,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:16:36.78,0:16:38.78,Default,,0,0,0,,Now to get some payback.
+Dialogue: 0,0:16:42.95,0:16:44.65,Default,,0,0,0,,Weird day.
+Dialogue: 0,0:16:44.65,0:16:46.62,Default,,0,0,0,,Nah. About average.
+Dialogue: 0,0:16:47.11,0:16:49.68,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:16:50.15,0:16:51.42,Default,,0,0,0,,Comfortable?
+Dialogue: 0,0:16:58.65,0:17:01.25,Default,,0,0,0,,whoosh
+Dialogue: 0,0:17:04.51,0:17:05.61,Default,,0,0,0,,thud
+Dialogue: 0,0:17:08.98,0:17:11.98,Default,,0,0,0,,Do not interfere, or I'll be\Nforced to crush you.
+Dialogue: 0,0:17:11.98,0:17:14.45,Default,,0,0,0,,Oh, yeah?\NYou and what army?
+Dialogue: 0,0:17:17.51,0:17:20.11,Default,,0,0,0,,[low roars]
+Dialogue: 0,0:17:24.18,0:17:25.68,Default,,0,0,0,,You had to ask.
+Dialogue: 0,0:17:25.68,0:17:29.08,Default,,0,0,0,,This alien chick thinks\Nshe can get my ride towed
+Dialogue: 0,0:17:29.08,0:17:32.61,Default,,0,0,0,,make me go to the D.M.V.,\Nand take a road test?
+Dialogue: 0,0:17:32.61,0:17:35.18,Default,,0,0,0,,I don't need\Nno stinkin' road test!
+Dialogue: 0,0:17:35.18,0:17:38.55,Default,,0,0,0,,Uh, dude?\NNone of that stuff's her fault.
+Dialogue: 0,0:17:38.55,0:17:40.02,Default,,0,0,0,,Yeah?
+Dialogue: 0,0:17:40.01,0:17:42.78,Default,,0,0,0,,Well, she's trying\Nto kidnap Kiva.
+Dialogue: 0,0:17:42.78,0:17:44.85,Default,,0,0,0,,That ain't cool, neither.
+Dialogue: 0,0:17:44.85,0:17:46.42,Default,,0,0,0,,[knuckles cracking]
+Dialogue: 0,0:17:46.41,0:17:48.84,Default,,0,0,0,,[rock music]
+Dialogue: 0,0:17:53.91,0:17:56.51,Default,,0,0,0,,[thudding]
+Dialogue: 0,0:18:00.98,0:18:02.25,Default,,0,0,0,,zap
+Dialogue: 0,0:18:05.65,0:18:08.35,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:18:08.35,0:18:10.52,Default,,0,0,0,,Now how long's this gonna take?
+Dialogue: 0,0:18:13.05,0:18:14.32,Default,,0,0,0,,Klak!
+Dialogue: 0,0:18:15.55,0:18:17.65,Default,,0,0,0,,Giant space monster\Nat 12 o'clock.
+Dialogue: 0,0:18:17.65,0:18:20.85,Default,,0,0,0,,Giant space monster\Nat 3 o'clock, 4 o'clock
+Dialogue: 0,0:18:20.85,0:18:24.35,Default,,0,0,0,,6, no, 9 o'clock! Oh, man!
+Dialogue: 0,0:18:24.35,0:18:26.58,Default,,0,0,0,,I got your clocks right here.
+Dialogue: 0,0:18:26.58,0:18:27.88,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:18:27.88,0:18:29.45,Default,,0,0,0,,zap
+Dialogue: 0,0:18:40.35,0:18:42.78,Default,,0,0,0,,[thudding]
+Dialogue: 0,0:18:44.88,0:18:46.75,Default,,0,0,0,,[low roars]
+Dialogue: 0,0:18:46.75,0:18:48.35,Default,,0,0,0,,You've been a nuisance.
+Dialogue: 0,0:18:48.35,0:18:51.95,Default,,0,0,0,,But it's a small price\Nto pay for this prize.
+Dialogue: 0,0:18:51.95,0:18:54.48,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:18:54.48,0:18:56.88,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:18:58.45,0:18:59.55,Default,,0,0,0,,snap
+Dialogue: 0,0:19:00.15,0:19:02.75,Default,,0,0,0,,[roaring]
+Dialogue: 0,0:19:12.88,0:19:14.58,Default,,0,0,0,,[grumbling]
+Dialogue: 0,0:19:14.58,0:19:16.48,Default,,0,0,0,,Khatzi! Ugh!
+Dialogue: 0,0:19:17.48,0:19:20.61,Default,,0,0,0,,You know,\Nthat rather hurts.
+Dialogue: 0,0:19:20.61,0:19:23.21,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:19:27.81,0:19:30.48,Default,,0,0,0,,Oh, I do thank you\Nfor releasing us.
+Dialogue: 0,0:19:36.25,0:19:38.88,Default,,0,0,0,,We've been enslaved\Nby this bounty hunter
+Dialogue: 0,0:19:38.88,0:19:40.88,Default,,0,0,0,,and these dreadful collars.
+Dialogue: 0,0:19:40.88,0:19:43.48,Default,,0,0,0,,You mean, that thing can talk?
+Dialogue: 0,0:19:43.48,0:19:45.81,Default,,0,0,0,,You mean,\Nthat\N{\i1}thing{\i0}\Ncan talk?
+Dialogue: 0,0:19:47.91,0:19:50.38,Default,,0,0,0,,I'm afraid we've created\Nquite a mess.
+Dialogue: 0,0:19:51.71,0:19:54.31,Default,,0,0,0,,Uhh...no worries.
+Dialogue: 0,0:19:54.31,0:19:56.11,Default,,0,0,0,,I do it all the time.
+Dialogue: 0,0:19:56.51,0:19:59.11,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:20:01.61,0:20:03.21,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:20:03.21,0:20:07.34,Default,,0,0,0,,Phoo.\N{\i1}That's{\i0}\Nfor wanting\Nto extract my brain.
+Dialogue: 0,0:20:08.15,0:20:10.08,Default,,0,0,0,,I suppose I had best deliver her
+Dialogue: 0,0:20:10.08,0:20:12.51,Default,,0,0,0,,to the proper authorities\Non my world.
+Dialogue: 0,0:20:12.51,0:20:15.08,Default,,0,0,0,,'She's wanted on several\Ncounts of kidnapping'
+Dialogue: 0,0:20:15.08,0:20:16.98,Default,,0,0,0,,'and information trafficking.'
+Dialogue: 0,0:20:16.98,0:20:21.68,Default,,0,0,0,,If you ever find yourself in the\NGuralton cluster, do stop by.
+Dialogue: 0,0:20:30.41,0:20:32.84,Default,,0,0,0,,[zapping]
+Dialogue: 0,0:20:37.25,0:20:39.65,Default,,0,0,0,,So, she was here for you.
+Dialogue: 0,0:20:39.65,0:20:41.38,Default,,0,0,0,,Did she even mention me?
+Dialogue: 0,0:20:41.88,0:20:43.81,Default,,0,0,0,,No, sorry.
+Dialogue: 0,0:20:43.81,0:20:45.28,Default,,0,0,0,,Aw, man.
+Dialogue: 0,0:20:46.98,0:20:49.81,Default,,0,0,0,,[Sighs]\NYes, Coop, she was here for you.
+Dialogue: 0,0:20:49.81,0:20:53.28,Default,,0,0,0,,She heard all about your amazing\Nrobot piloting skills.
+Dialogue: 0,0:20:53.28,0:20:55.18,Default,,0,0,0,,I knew it. I knew it!
+Dialogue: 0,0:20:55.18,0:20:57.81,Default,,0,0,0,,Okay, who wants to celebrate?
+Dialogue: 0,0:20:57.81,0:20:59.44,Default,,0,0,0,,They got those new pizzas
+Dialogue: 0,0:20:59.45,0:21:02.18,Default,,0,0,0,,wrapped around a ham\Nat the Pizza Hutch.
+Dialogue: 0,0:21:02.18,0:21:04.08,Default,,0,0,0,,[Clank]\NHey!
+Dialogue: 0,0:21:04.08,0:21:06.28,Default,,0,0,0,,'Aw, come on.'
+Dialogue: 0,0:21:06.28,0:21:07.98,Default,,0,0,0,,'I just can't win!'
+Dialogue: 0,0:21:07.98,0:21:09.38,Default,,0,0,0,,[upbeat music]
+Dialogue: 0,0:21:09.38,0:21:12.61,Default,,0,0,0,,Oh, well,\NPizza Hutch it is.
+Dialogue: 0,0:21:13.85,0:21:16.42,Default,,0,0,0,,[metal scraping]
+Dialogue: 0,0:21:20.01,0:21:22.21,Default,,0,0,0,,[instrumental music]
